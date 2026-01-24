@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carambar & Co - La machine à blagues</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1 class="logo">Carambar <span class="small">& Co</span></h1>
+            <p class="tagline">C'est de la barre !</p>
+        </header>
+
+        <main class="card">
+            <div id="joke-container">
+                <p id="joke-question" class="question">Prêt pour une blague ?</p>
+                <p id="joke-answer" class="answer hidden">Cliquez sur le bouton !</p>
+            </div>
+
+            <div class="loader" id="loader"></div>
+        </main>
+
+        <button id="btn-get-joke" class="cta-button">Déplier un Carambar</button>
+
+        <footer>
+            <p>© 2024 Carambar & Co - Projet CDA</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
