@@ -1,4 +1,4 @@
-const baseUrl = "https://carambar-back-cda.onrender.com";
+const baseUrl = "https://carambar-back-zvmd.onrender.com";
 
 const btn = document.getElementById('btn-get-joke');
 const questionEl = document.getElementById('joke-question');
